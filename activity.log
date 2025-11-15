@@ -13,3 +13,4 @@
 2025-09-10 06:31:03 add fallback
 2025-06-09 10:02:29 fix bug
 2025-05-02 15:09:56 update deployment script
+2025-11-15 05:36:42 patch memory leak
